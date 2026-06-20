@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sidekyk for Indian Event Management — the team and toolkit you build your business on</title>
+<meta name="description" content="Sidekyk doesn't sell you software with a fixed feature list. It gives India's event SMEs a technology team and a toolkit inside WhatsApp — and you build how your business runs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1a1614; --ink-2:#2c2520; --paper:#fbf7ef; --paper-2:#f3ebdc;
+    --gold:#c2922b; --gold-bright:#e6b53f; --maroon:#7c2d2d; --saffron:#d97a28;
+    --green:#1f7a55; --muted:#6f655c; --line:rgba(26,22,20,.12);
+    --serif:'Fraunces',Georgia,'Times New Roman',serif;
+    --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  section{padding:88px 0}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;letter-spacing:-.01em}
+  h2{font-size:clamp(28px,4vw,46px);margin-bottom:18px}
+  h3{font-size:22px;margin-bottom:8px}
+  .eyebrow{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+  .lede{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:62ch}
+  a{color:var(--maroon)}
+  .btn{display:inline-block;background:var(--ink);color:var(--paper);padding:15px 28px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(26,22,20,.22)}
+  .btn-gold{background:linear-gradient(135deg,var(--gold-bright),var(--gold));color:var(--ink)}
+  .hero{background:radial-gradient(120% 120% at 80% 0%,#231d18 0%,#15110e 60%);color:var(--paper);position:relative;overflow:hidden;padding:120px 0 110px}
+  .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(40% 60% at 85% 20%,rgba(230,181,63,.16),transparent 70%),radial-gradient(30% 40% at 10% 90%,rgba(124,45,45,.25),transparent 70%);pointer-events:none}
+  .hero .wrap{position:relative;z-index:1}
+  .hero h1{font-size:clamp(38px,6.2vw,72px);color:#fff;max-width:17ch}
+  .hero h1 em{font-style:normal;color:var(--gold-bright)}
+  .hero .lede{color:#d9cfc2;margin:26px 0 36px;max-width:56ch}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .hero-note{color:#9a8e80;font-size:14px;margin-top:22px;max-width:60ch}
+  .hero-tag{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(230,181,63,.4);color:var(--gold-bright);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:26px}
+  .center{text-align:center;margin:0 auto}
+  .center .lede{margin-left:auto;margin-right:auto}
+  .grid{display:grid;gap:20px}
+  .g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;transition:transform .15s,box-shadow .15s}
+  .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(26,22,20,.08)}
+  .card .num{font-family:var(--serif);font-size:14px;font-weight:600;color:var(--gold);border:1px solid var(--line);width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .card p{font-size:15px;color:var(--muted)}.card h3{font-size:18px}
+  .band-dark{background:var(--ink-2);color:var(--paper)}
+  .band-dark .lede{color:#cdbfae}
+  .band-dark .card{background:#322a23;border-color:rgba(255,255,255,.08)}
+  .band-dark .card h3{color:#fff}.band-dark .card p{color:#bcae9d}
+  .band-dark .card .num{color:var(--gold-bright);border-color:rgba(255,255,255,.18)}
+  .pull{font-family:var(--serif);font-size:clamp(20px,2.4vw,28px);line-height:1.35;color:var(--ink);border-left:3px solid var(--gold);padding:6px 0 6px 22px;margin:14px 0}
+  .pull cite{display:block;font-family:var(--sans);font-size:14px;font-style:normal;color:var(--muted);margin-top:10px}
+  .model{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+  .model > div{padding:30px 26px;border-right:1px solid var(--line)}
+  .model > div:last-child{border-right:none}
+  .model .tag{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+  .model .we .tag{color:var(--gold)}.model .you .tag{color:var(--maroon)}.model .together .tag{color:var(--green)}
+  .model h3{font-size:19px;margin-bottom:10px}
+  .model ul{list-style:none;font-size:14.5px;color:var(--muted)}
+  .model li{padding:5px 0 5px 20px;position:relative}
+  .model li::before{content:"\203A";position:absolute;left:0;color:var(--gold);font-weight:700}
+  .team .card{display:flex;flex-direction:column}
+  .role{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--maroon);margin-bottom:6px}
+  .skill-list{margin-top:14px;display:flex;flex-wrap:wrap;gap:7px}
+  .chip{font-size:12px;background:var(--paper-2);color:var(--ink-2);padding:4px 10px;border-radius:999px;font-weight:500}
+  .ahas{display:grid;gap:26px;grid-template-columns:repeat(2,1fr)}
+  .phone{background:#0e1513;border-radius:22px;padding:14px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+  .phone-top{color:#cfe9d8;font-size:13px;font-weight:600;padding:6px 8px 12px;display:flex;align-items:center;gap:8px;border-bottom:1px solid rgba(255,255,255,.07)}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--green)}
+  .chat{padding:14px 6px 4px;display:flex;flex-direction:column;gap:9px}
+  .bubble{max-width:84%;padding:10px 13px;border-radius:14px;font-size:14px;line-height:1.45}
+  .me{align-self:flex-end;background:#d8fdd2;color:#0b2e1a;border-bottom-right-radius:4px}
+  .sk{align-self:flex-start;background:#fff;color:#1a1614;border-bottom-left-radius:4px}
+  .sk b{color:var(--maroon)}
+  .aha-cap{margin-top:14px}.aha-cap h3{font-size:18px}.aha-cap p{color:var(--muted);font-size:15px}
+  .cmp{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:15px}
+  .cmp th,.cmp td{padding:15px 16px;text-align:left;border-bottom:1px solid var(--line)}
+  .cmp thead th{background:var(--paper-2);font-family:var(--sans);font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2)}
+  .cmp tbody th{font-weight:600}
+  .cmp .skk{background:rgba(194,146,43,.08);font-weight:700;color:var(--ink)}
+  .cmp .y{color:var(--green);font-weight:700}.cmp .n{color:#b23b3b}.cmp td small{color:var(--muted);font-weight:400}
+  .noc{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}
+  .noc .card{padding:20px}
+  .noc .city{font-family:var(--serif);font-size:19px;color:var(--maroon);margin-bottom:8px}
+  .noc ul{list-style:none;font-size:14px;color:var(--muted)}
+  .noc li{padding:3px 0;border-bottom:1px dashed var(--line)}.noc li b{color:var(--ink)}
+  .trust{background:#fff;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:14px;padding:24px 26px;margin-top:30px}
+  .trust h3{color:var(--green)}
+  .price-grid{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
+  .price-grid .card{text-align:center}.price-grid .card .num{margin:0 auto 14px}
+  .price-grid .big{font-family:var(--serif);font-size:26px;color:var(--ink);margin:8px 0}
+  .final{background:radial-gradient(120% 120% at 20% 0%,#231d18,#15110e);color:#fff;text-align:center}
+  .final h2{color:#fff;max-width:22ch;margin:0 auto 18px}.final .lede{color:#cdbfae;margin:0 auto 32px}
+  footer{background:var(--ink);color:#9a8e80;font-size:13px;padding:40px 0}
+  footer .wrap{display:flex;flex-direction:column;gap:14px}
+  footer .disc{border-top:1px solid rgba(255,255,255,.08);padding-top:18px;line-height:1.7}
+  footer b{color:#cdbfae}
+  @media(max-width:860px){.g2,.g3,.g4,.ahas,.noc,.price-grid,.model{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr}.model > div{border-right:none;border-bottom:1px solid var(--line)}section{padding:64px 0}.cmp{display:block;overflow-x:auto;white-space:nowrap}}
+  @media(max-width:520px){.g4{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <span class="hero-tag">● The platform for India's event SMEs · Lives in WhatsApp</span>
+  <h1>You're the builder. We hand you the <em>team and the tools.</em></h1>
+  <p class="lede">Sidekyk isn't software with a fixed feature list. It's a technology team and a toolkit inside the WhatsApp you already run your business from — and <strong>you</strong> direct it to build how your events business actually works. The way a big firm has departments. Without hiring five managers you can't afford.</p>
+  <div class="hero-cta"><a href="#model" class="btn btn-gold">How the platform works</a><a href="#aha" class="btn" style="background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2)">See it in a chat</a></div>
+  <p class="hero-note">You forward a client enquiry; your sales teammate drafts a proposal, a GST quotation and a client microsite for you to refine and send. You stay in control — it does the legwork.</p>
+</div></header>
+
+<section><div class="wrap">
+  <span class="eyebrow">The honest truth about your business</span>
+  <h2>Right now, <span style="color:var(--maroon)">you are the company.</span></h2>
+  <p class="lede" style="margin-bottom:34px">200+ WhatsApp messages across 15 live deals. A client wants a revised quote, a venue needs the police NOC copy, a caterer wants an advance, your crew lead can't find the LED wall vendor. You context-switch every four minutes — and you grow only as fast as one person's memory allows. You don't need a rigid product bolted onto that. You need leverage inside it.</p>
+  <div class="grid g2"><div><p class="pull">"In India, everyone is an event manager — so it takes very hard work to get projects. During peak season I work like 22 hours a day."<cite>— event SME owner, r/StartUpIndia</cite></p></div><div><p class="pull">"Running a small business here feels less about selling and more about chasing payments."<cite>— small-business owner, India forums</cite></p></div></div>
+</div></section>
+
+<section id="model" class="band-dark"><div class="wrap">
+  <span class="eyebrow">How Sidekyk actually works</span>
+  <h2 style="color:#fff">We don't build your business for you. We give you the power to.</h2>
+  <p class="lede" style="margin-bottom:40px">Think of Sidekyk as the scaffolding, the environment and the crew — not a finished building. We supply real tools and an AI team that wields them; you bring the judgment, the relationships and the taste that make it <em>your</em> firm. Here's the honest split:</p>
+  <div class="model">
+    <div class="we"><div class="tag">What the platform gives</div><h3>The toolkit &amp; the team</h3><ul><li>An AI team in WhatsApp — sales, production, compliance, finance, event-day</li><li>Tools they wield: publish polished web pages, generate moodboards, research the web, remember your context, broadcast to a crew, read images, handle voice</li><li>India-specific reference data: per-city permission authorities, lead times, cost ranges</li><li>The environment + the path — you don't start from a blank page</li></ul></div>
+    <div class="you"><div class="tag">What you bring</div><h3>The builder</h3><ul><li>Your vendors, your pricing, your style, your client relationships</li><li>Your call on every draft — you approve and send, nothing goes out without you</li><li>The way you want your firm to run — Sidekyk adapts to it, not the other way round</li></ul></div>
+    <div class="together"><div class="tag">What you build together</div><h3>A firm that runs like a big one</h3><ul><li>Proposals, quotations and client microsites — drafted on tap, sent in your voice</li><li>Permission checklists + drafted applications, deadlines back-planned</li><li>A living plan, vendor RFQs, an event-day war room, a post-event portfolio page</li><li>Your own way of working — compounding, not rebuilt from zero each time</li></ul></div>
+  </div>
+  <p class="lede" style="margin-top:26px;font-size:16px">Most of what your team does is the AI reasoning over those tools and your context — flexible and yours to direct, not a rigid menu. A few things ride external rails we're still wiring (see "what's live vs coming" below). We'd rather tell you exactly where the line is than pretend there isn't one.</p>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">The eight fires you fight every week</span>
+  <h2>The problems this leverage is pointed at</h2>
+  <p class="lede" style="margin-bottom:40px">None of these are new to you — you've just accepted them as "how events are." They're exactly what a team-plus-toolkit is for.</p>
+  <div class="grid g4">
+    <div class="card"><div class="num">1</div><h3>Leads leak</h3><p>Enquiries land across WhatsApp, Instagram, WedMeGood, JustDial, referrals — and go cold because no one followed up on day 3.</p></div>
+    <div class="card"><div class="num">2</div><h3>Proposals crawl</h3><p>Every quote rebuilt in Canva + Excel from the last one. An evening's work; pricing slips, formatting drifts off-brand.</p></div>
+    <div class="card"><div class="num">3</div><h3>The NOC maze</h3><p>Police, fire, sound, traffic, excise, drone — city-and-venue-specific tribal knowledge, hard deadlines, real shut-down risk.</p></div>
+    <div class="card"><div class="num">4</div><h3>Planning sprawls</h3><p>Timelines and run-of-show live in Excel and someone's head. Scope changes aren't versioned. No single source of truth.</p></div>
+    <div class="card"><div class="num">5</div><h3>Vendor chaos</h3><p>RFQs, quote comparisons, bookings, advances and call-times scattered across ad-hoc WhatsApp groups.</p></div>
+    <div class="card"><div class="num">6</div><h3>Event-day adrenaline</h3><p>Coordination by walkie and shouting. Cues slip. You're the single point of failure standing at the venue at 5am.</p></div>
+    <div class="card"><div class="num">7</div><h3>Money is opaque</h3><p>Advances, balances and per-event margin reconciled after the fact — often revealing a loss on a "prestige" event.</p></div>
+    <div class="card"><div class="num">8</div><h3>You're the ceiling</h3><p>Growth is capped by one person's bandwidth. You can't take on more without more chaos.</p></div>
+  </div>
+</div></section>
+
+<section class="band-dark"><div class="wrap">
+  <span class="eyebrow">The expensive ones you can't see</span>
+  <h2 style="color:#fff">What's <span style="color:var(--gold-bright)">quietly costing you</span> the most</h2>
+  <p class="lede" style="margin-bottom:40px">These don't show up as a fire on event day. They show up as money and growth that never arrives — and you blame "the market." A big firm has departments that catch every one. Now you have the leverage to, too.</p>
+  <div class="grid g2">
+    <div class="card"><div class="num">A</div><h3>The permission lead-time trap</h3><p>You sell a date, then find the loudspeaker or fire NOC window already closed. Permission timelines should drive your <em>sales</em> timeline — so the compliance teammate back-plans deadlines from the event date the moment you win.</p></div>
+    <div class="card"><div class="num">B</div><h3>Every won event is an asset you throw away</h3><p>Each event's vendor list, costs and run-sheet is a template for the next one — but it's lost in chat. With memory, you reuse instead of rebuilding from zero.</p></div>
+    <div class="card"><div class="num">C</div><h3>You quote on gut and bleed margin</h3><p>With no per-event actuals feeding back, you under-price transport, overtime and add-ons again and again. A teammate that tracks it changes that.</p></div>
+    <div class="card"><div class="num">D</div><h3>Cold leads die from silence, not price</h3><p>Most lost deals weren't rejected — no one followed up on day 3, 7, 14. A teammate watching the cadence fixes what you'd written off as luck.</p></div>
+    <div class="card"><div class="num">E</div><h3>Vendor reliability is data you never use</h3><p>You <em>know</em> which caterer is always late — but it's never captured, so you keep re-booking risk. Captured in memory, it changes who you hire.</p></div>
+    <div class="card"><div class="num">F</div><h3>The 48-hour afterglow is free pipeline</h3><p>The two days after an event are the best moment for a testimonial, a referral and a portfolio page — and everyone's exhausted. A teammate that drafts it turns that into your next lead.</p></div>
+    <div class="card"><div class="num">G</div><h3>WhatsApp is your CRM — and it's lossy</h3><p>"Client approved the gold theme," payment promises, approvals — buried in scrollback. Structured memory means the same questions stop getting re-asked.</p></div>
+    <div class="card"><div class="num">H</div><h3>You look smaller than you are</h3><p>A polished, instant, on-brand client experience is what separates you from Wizcraft in the client's <em>perception</em>. The toolkit hands you that layer — the one you currently under-invest in.</p></div>
+  </div>
+</div></section>
+
+<section class="team"><div class="wrap">
+  <span class="eyebrow">Not features. A team you direct.</span>
+  <h2>The departments a big firm has — yours to command in WhatsApp</h2>
+  <p class="lede" style="margin-bottom:40px">You don't toggle features. You talk to teammates — and they put the toolkit to work the way you ask. Here's who's in the chat and the kind of work you can hand each one.</p>
+  <div class="grid g3">
+    <div class="card"><div class="role">Chief of staff</div><h3>Concierge</h3><p>Your WhatsApp face. Routes every message, answers the fast stuff, tells banter from action, relays the team's updates to you.</p><div class="skill-list"><span class="chip">capture lead</span><span class="chip">daily brief</span><span class="chip">quick status</span></div></div>
+    <div class="card"><div class="role">BD + client servicing</div><h3>Sales &amp; Proposals</h3><p>Drafts premium proposals and GST-correct quotations for you to refine, spins up a client microsite, and nudges you before a deal goes quiet.</p><div class="skill-list"><span class="chip">build proposal</span><span class="chip">quotation</span><span class="chip">pipeline nudge</span><span class="chip">client microsite</span></div></div>
+    <div class="card"><div class="role">Event producer</div><h3>Production Planner</h3><p>Holds the living plan, runs vendor RFQs, lays quotes side-by-side, and re-uses your past events as a starting template.</p><div class="skill-list"><span class="chip">event plan</span><span class="chip">vendor RFQ</span><span class="chip">run-of-show</span><span class="chip">reuse past event</span></div></div>
+    <div class="card"><div class="role">Liaison officer</div><h3>Permissions &amp; Compliance</h3><p>Knows the permission maze per city + venue from real reference data, drafts the applications for you to file, and back-plans every deadline.</p><div class="skill-list"><span class="chip">permission checklist</span><span class="chip">draft application</span><span class="chip">deadline back-plan</span></div></div>
+    <div class="card"><div class="role">On-ground producer</div><h3>Event-Day Coordinator</h3><p>Your war room. One message starts the run-sheet; each vendor gets a timed ping; one broadcast re-times everyone when the baraat runs late.</p><div class="skill-list"><span class="chip">start run-sheet</span><span class="chip">cue tracking</span><span class="chip">broadcast to crew</span></div></div>
+    <div class="card" style="border-color:rgba(194,146,43,.4)"><div class="role" style="color:var(--gold)">Built in</div><h3>Finance &amp; Marketing</h3><p>Keeps a running view of advances and per-event margin so you catch a leak early — then turns a finished event into testimonials, referrals and a portfolio page.</p><div class="skill-list"><span class="chip">per-event P&amp;L</span><span class="chip">track money</span><span class="chip">post-event</span></div></div>
+  </div>
+</div></section>
+
+<section id="aha" class="band-dark"><div class="wrap">
+  <span class="eyebrow">You direct · it does the legwork · you approve</span>
+  <h2 style="color:#fff">Four moments your day actually changes</h2>
+  <p class="lede" style="margin-bottom:44px">All of this happens inside one WhatsApp thread — no dashboard, no fields. And notice who's in charge: you ask, it drafts, you decide.</p>
+  <div class="ahas">
+    <div><div class="phone"><div class="phone-top"><span class="dot"></span> Sidekyk · online</div><div class="chat">
+      <div class="bubble me">300 pax sangeet, Jaipur, Dec 12, budget ~25 lakh — forwarding the client's msg</div>
+      <div class="bubble sk">On it. Lead added to your pipeline.<br>Here's a first-cut <b>proposal</b> with a moodboard, a <b>GST quotation</b> (decor / catering / stay / logistics) and a shareable <b>client microsite</b> — review and tweak before you send 👇</div>
+      <div class="bubble sk">🔗 sidekyk.page/sangeet-sharma</div>
+      <div class="bubble me">Fixed two numbers. Sent it myself. 🙌</div></div></div>
+      <div class="aha-cap"><h3>You move fast without losing your voice</h3><p>It drafts the heavy stuff so you respond before interest cools — you still decide what goes out.</p></div></div>
+    <div><div class="phone"><div class="phone-top"><span class="dot"></span> Sidekyk · online</div><div class="chat">
+      <div class="bubble me">What permissions for a 500-pax wedding at this Jaipur venue, bar + DJ till midnight?</div>
+      <div class="bubble sk">Likely: <b>police permission, fire NOC, loudspeaker licence, excise permit</b> + a <b>music licence</b>.<br>⚠️ Sound after 10pm is restricted under the Noise Pollution Rules — plan for it.</div>
+      <div class="bubble sk">Lead times mean start the police + loudspeaker filings by <b>~Nov 18</b>. Want me to draft the applications for you to submit?</div>
+      <div class="bubble me">Yes — draft them. I'll file.</div></div></div>
+      <div class="aha-cap"><h3>The maze, mapped to your event</h3><p>Checklist + drafted applications + back-planned deadlines from real reference data. You file — it never pretends to.</p></div></div>
+    <div><div class="phone"><div class="phone-top"><span class="dot"></span> Sidekyk · online</div><div class="chat">
+      <div class="bubble sk">Heads up — the <b>Mehta corporate offsite</b> has been quiet 6 days. Want me to draft a warm follow-up?</div>
+      <div class="bubble me">Yes please</div>
+      <div class="bubble sk">Drafted — here it is for your OK before it sends. ✅</div>
+      <div class="bubble me">Send it</div></div></div>
+      <div class="aha-cap"><h3>The pipeline you'd have forgotten</h3><p>It watches the cadence and proposes the nudge; you approve. Deals stop dying from silence.</p></div></div>
+    <div><div class="phone"><div class="phone-top"><span class="dot"></span> Sidekyk · online</div><div class="chat">
+      <div class="bubble me">start the run-sheet</div>
+      <div class="bubble sk">Done — every vendor has their call time. I'll ping each as their slot nears.</div>
+      <div class="bubble sk">2pm → LED wall. 4pm → catering. 6pm → band. ✅</div>
+      <div class="bubble me">baraat delayed 30 min</div>
+      <div class="bubble sk">Re-timed the floor and <b>broadcast it to all vendors at once.</b> Go enjoy the wedding.</div></div></div>
+      <div class="aha-cap"><h3>The event-day war room</h3><p>One command runs the floor. You watch your client's event instead of chasing it.</p></div></div>
+  </div>
+</div></section>
+
+<section id="different"><div class="wrap">
+  <span class="eyebrow">The honest competitive picture</span>
+  <h2>We're not trying to out-feature anyone. <span style="color:var(--maroon)">We fit where they can't.</span></h2>
+  <p class="lede" style="margin-bottom:34px">The global tools are built for a different country and a different kind of wedding. The Indian platforms sell you leads, not a back-office. None of them are a team-and-toolkit that lives where you already work, speaks India, and bends to how <em>you</em> run things.</p>
+  <table class="cmp">
+    <thead><tr><th>How you actually work</th><th>HoneyBook / Aisle&nbsp;Planner</th><th>WedMeGood / JustDial</th><th class="skk">Sidekyk</th></tr></thead>
+    <tbody>
+      <tr><th>Lives in WhatsApp, no new app</th><td class="n">✕ web / portal</td><td class="n">✕ marketplace app</td><td class="skk y">✓ native</td></tr>
+      <tr><th>Built &amp; priced for India</th><td class="n">✕ USD, not in India</td><td class="y">✓ India</td><td class="skk y">✓ India, INR</td></tr>
+      <tr><th>India permission reference + drafted apps</th><td class="n">✕</td><td class="n">✕</td><td class="skk y">✓ <small>you file</small></td></tr>
+      <tr><th>GST-aware quotations + advance tracking</th><td class="n">✕</td><td class="n">✕</td><td class="skk y">✓ <small>live UPI collection coming</small></td></tr>
+      <tr><th>Event-day run-sheet + broadcast</th><td class="n">✕ planning only</td><td class="n">✕ lead-gen only</td><td class="skk y">✓</td></tr>
+      <tr><th>Adapts to your way of working</th><td class="n">✕ fixed product</td><td class="n">✕ fixed product</td><td class="skk y">✓ a team you direct</td></tr>
+      <tr><th>No annual lock-in</th><td class="n">✕ subscription</td><td class="n">✕ 1-yr lock, no pause</td><td class="skk y">✓ per-event / pausable</td></tr>
+    </tbody>
+  </table>
+  <div class="grid g2" style="margin-top:34px">
+    <p class="pull">"Once you take their plan they force you to continue for one year whether you benefit or not… you never know how much you're charged per lead."<cite>— event-services owner on a lead platform</cite></p>
+    <p class="pull">"All these wedding portals are a scam — 100% fake leads."<cite>— r/DesiWeddings</cite></p>
+  </div>
+</div></section>
+
+<section class="band-dark"><div class="wrap">
+  <span class="eyebrow">Grounded in Indian reality</span>
+  <h2 style="color:#fff">It knows <span style="color:var(--gold-bright)">your city</span>, not a generic checklist</h2>
+  <p class="lede" style="margin-bottom:36px">The compliance teammate carries real, citeable, per-city reference data — authorities, indicative fees, lead times and portals — so you can quote a client with confidence and start filings on time. A few examples it works from:</p>
+  <div class="noc">
+    <div class="card"><div class="city">Delhi</div><ul><li>Temp liquor <b>P-10 ₹15,000</b> (registered venue)</li><li>Fire NOC ₹0 + <b>₹3,000/day</b> engine standby</li><li>Performance licence — scale-based</li></ul></div>
+    <div class="card"><div class="city">Bengaluru</div><ul><li>Liquor <b>CL-5 ₹20,000/day</b> (non-commercial)</li><li>₹75,000/day commercial · ₹40k tatkal</li><li>Sound banned 10pm–6am</li></ul></div>
+    <div class="card"><div class="city">Goa (beach)</div><ul><li>Unified <b>gczma.in</b> portal</li><li>CRZ permission + <b>mandatory sound</b> permit</li><li>Fire <b>₹10/sq.m</b> · sound ₹15k–21k</li></ul></div>
+  </div>
+  <div class="trust"><h3>What's live today vs what's coming — straight from us</h3>
+    <p style="color:#bcae9d;margin-top:8px">We'd rather you trust us than be impressed and disappointed. <b>Live now:</b> the AI team and the toolkit — drafting proposals/quotations, publishing client microsites &amp; portfolio pages, permission checklists + drafted applications from reference data, vendor RFQs, the run-sheet &amp; crew broadcast, and memory that compounds your past events. <b>You always file your own permits</b> (no portal lets software file them) and <b>you approve everything before it sends.</b> <b>Coming:</b> live UPI payment collection and GST e-invoicing on government rails — today the finance teammate tracks advances and balances and marks payment links as drafts. On music licensing the law is genuinely unsettled, so the team <b>cites it and flags the uncertainty</b> rather than inventing a clean answer. Honest guidance beats confident fiction when a wedding can be stopped at the gate.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap center" style="max-width:760px">
+  <span class="eyebrow">Pricing that respects a lumpy calendar</span>
+  <h2>Pay when you're working. Pause when you're not.</h2>
+  <p class="lede" style="margin-bottom:44px">Your year isn't flat — peak season slams, the monsoon goes quiet. Annual lock-ins (the thing vendors rage about most) punish exactly that shape. The platform is built the opposite way.</p>
+</div>
+<div class="wrap"><div class="price-grid">
+  <div class="card"><div class="num">₹</div><div class="big">Per-event or seasonal</div><p style="color:var(--muted)">Priced to your book of work — not a flat yearly fee you pay through the off-season.</p></div>
+  <div class="card"><div class="num">⏸</div><div class="big">Pausable</div><p style="color:var(--muted)">Quiet stretch? Pause. No one-year handcuffs.</p></div>
+  <div class="card"><div class="num">👁</div><div class="big">Transparent</div><p style="color:var(--muted)">You always know what you pay for — no mystery per-lead pricing from a black box.</p></div>
+</div>
+<p class="center" style="color:var(--muted);font-size:14px;margin-top:26px;max-width:72ch">For context, a small firm runs ~12–35 events a year at a 25–40% gross margin — the platform is priced to be a rounding error against the margin it protects and the events it helps you take on. Final packaging is being set with early partners.</p></div></section>
+
+<section class="final"><div class="wrap">
+  <h2>You bring the business. We'll hand you the team and the tools.</h2>
+  <p class="lede">Stop being the bottleneck. Take on more events with the same people, give clients an experience that matches your work — and build your firm your way, to the power of the platform.</p>
+  <a href="#model" class="btn btn-gold">See how the platform works</a>
+  <p style="color:#9a8e80;font-size:14px;margin-top:24px">Sidekyk for Indian Event Management · A technology team in your WhatsApp</p>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b>Sidekyk</b> — we don't sell finished software. We give you industry-specific AI teams and tools that work from WhatsApp, so you can build how your business runs.</div>
+  <div class="disc"><b>Grounded, not embellished.</b> Most capabilities described are performed by an AI team composing a small set of platform tools (publishing web pages, generating images, web research, memory, crew broadcast) — they are flexible and AI-driven, not a fixed, guaranteed feature set, and you approve every output. Permission authorities, fees and lead times are indicative reference data that vary by venue, season and current rules — verify on the live portal before quoting. Sidekyk drafts permit applications and checklists; it does not file permits with government portals. Music-licensing guidance cites current law and flags unsettled questions — it is not legal advice; confirm with a qualified professional. Live UPI payment collection and GST e-invoicing are on the roadmap; today advances and balances are tracked and payment links are labelled drafts. Market and economics figures are directional, from public sources, being validated with early partners.</div>
+</div></footer>
+</body>
+</html>
